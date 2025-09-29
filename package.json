@@ -1,0 +1,19 @@
+{
+  "name": "health-check-api",
+  "version": "1.0.0",
+  "description": "Simple Health Check API",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "swagger-jsdoc": "6.2.8",
+    "swagger-ui-express": "5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "3.0.1"
+  }
+}
